@@ -1,15 +1,15 @@
 # ubiquitous
-A simple minimalistic startpage design based on another one I can't remember right now.
+A simple, minimal start page, based on an existing design I've since lost track of.
 
 It has a background randomizer and even an image randomizer (disabled by default), that change the background on each time the page is loaded.
  
-![preview](https://raw.githubusercontent.com/DanyBoss/ubiquitous/master/preview.png)
+![preview](https://raw.githubusercontent.com/ayydany/ubiquitous/master/preview.png)
 Preview of the Startpage
 
-[live version](https://danyboss.github.io/ubiquitous/)
+[live version](https://ubiquitous.ayydany.com)
 
-## Instalation
-Simply download from [here](https://github.com/DanyBoss/ubiquitous/archive/master.zip) and open it locally from your browser.
+## Installation
+Simply download from [here](https://github.com/ayydany/ubiquitous/archive/master.zip) and open it locally from your browser.
 
 ## Customization
 Changing the links is as simple as changing the links itself on the index.html file.
